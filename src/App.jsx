@@ -2,6 +2,19 @@ import { useState, useEffect } from 'react'
 
 const apps = [
   {
+    id: 19,
+    emoji: '👼',
+    image: '/screenshots/19.png',
+    title: 'Angels Plan · 벽바둑',
+    year: '2026.12',
+    category: 'life',
+    description: '데블스플랜에 나온 게임을 친구와 실시간으로 해 보는 픽셀 게임방. 첫 게임은 시즌2 벽바둑 — 방 만들고 링크 보내면 바로 대국. 규칙 옵션·관전·기보·일시정지까지.',
+    log: '벽바둑 실물 보드게임이 없어서, 그냥 만들어버림',
+    tags: ['Node.js', 'Socket.IO', '실시간 멀티플레이', 'Render'],
+    color: '#EAF5FF',
+    url: 'https://wallgo-c8wq.onrender.com',
+  },
+  {
     id: 18,
     emoji: '📰',
     title: '보도자료 작성 도우미',
